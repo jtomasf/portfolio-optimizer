@@ -1,0 +1,12 @@
+streamlit
+yfinance
+pandas
+numpy
+scipy
+statsmodels
+plotly
+matplotlib
+python-dateutil
+pandas-datareader
+
+
